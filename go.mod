@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/itchyny/gojq v0.12.21
-	github.com/onsi/gomega v1.47.3
+	github.com/onsi/gomega v1.47.7
 	k8s.io/api v0.37.4
 	k8s.io/apimachinery v0.37.4
 	sigs.k8s.io/controller-runtime v0.25.3
